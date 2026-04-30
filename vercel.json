@@ -1,0 +1,9 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/api/health", "destination": "/api/health" },
+    { "source": "/api/gemini-feedback", "destination": "/api/gemini-feedback" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
